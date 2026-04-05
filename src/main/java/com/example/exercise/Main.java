@@ -1,10 +1,9 @@
 package com.example.exercise;
 
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
-import java.util.stream.Stream;
+
 
 public class Main {
     public static void main(String[] args) {
@@ -122,7 +121,6 @@ public class Main {
     public static class Product {
         String name;
         double price;
-        boolean higher10;
 
         public Product(String name, double price) {
             this.name = name;
